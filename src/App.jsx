@@ -388,7 +388,7 @@ export default function App() {
       subtitle: "软件工程 本科",
       tag: "浙江工业大学 / ZJUT",
       noteText: "ZJUT",
-      desc: "全国软科 #68。主修机器学习、Linux开发、计算机组成原理、数据结构、数据库应用、计算机网络等。",
+      desc: "主修机器学习、Linux 开发、数据结构、编译原理等课程，斩获国家级科创竞赛全国二等奖，相关技术落地国家电网换流站。",
       isVideo: false,
       images: ["/zjt4.jpg", "/zjt3.jpg", "/zjt2.jpg", "/zjt1.jpg"]
     }

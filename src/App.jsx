@@ -500,7 +500,7 @@ export default function App() {
           <div className="relative z-10 pointer-events-none text-center max-w-4xl px-4 md:px-6 space-y-4 md:space-y-6">
 
             <h1 className="text-3xl sm:text-4xl md:text-6xl font-black text-[#1E3A8A] tracking-tight leading-tight">
-              以全球视野，构筑高可用<br className="hidden sm:inline" />金融科技底座。
+              以技术基座，赋能全域商业增长<br className="hidden sm:inline" />
             </h1>
 
             <p className="text-[#2E5AA7]/80 font-medium text-xs md:text-sm max-w-2xl mx-auto leading-relaxed tracking-wide">
@@ -690,7 +690,7 @@ export default function App() {
                     </div>
 
                     <p className="text-[#666666] text-sm md:text-lg leading-relaxed font-normal tracking-wide text-justify">
-                      麦吉尔大学商科硕士，计算机 + 金融 + 管理交叉背景，四年金融交易系统实战经验。熟悉股票及衍生品交易链路，具备扎实的编程与机器学习能力，擅长业务架构设计与落地，主导过创新产品从零到一搭建及大型系统运维，具备完整项目经验。持续钻研金融科技领域，热爱资本市场研究。
+                      麦吉尔大学商科硕士，计算机 + 商科交叉背景，四年金融交易系统实战经验。熟悉股票及衍生品交易链路，具备扎实的编程与机器学习能力，擅长业务架构设计与落地，主导过创新产品从零到一搭建及大型系统运维，具备完整项目经验。持续挑战、追求长期回报。
                     </p>
                   </div>
 

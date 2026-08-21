@@ -335,13 +335,14 @@ export default function App() {
   const timelineData = [
     {
       year: "2026",
-      fullDate: "2026.05 - 2026.06",
-      title: "自研量化投研系统",
-      subtitle: "个人量化交易与对冲分析平台",
+      fullDate: "2026.05 - 2026.08",
+      title: "自研多资产事件驱动量化策略",
+      subtitle: "个人量化交易与对冲分析",
       tag: "量化投研 / Quantitative Strategy",
-      desc: "自研多因子机器学习美股选股策略，覆盖数据接入、建模回测、绩效归因全流程，搭建 30+ 基础因子；个股收益预测准确率 70%，相对标普 500 实现 8% 年化超额收益。",
-      isVideo: true,
-      videoUrl: "/mqQuant.mp4"
+      noteText: "Quantitative Strategy",
+      desc: "搭建盘中异动响应的高频/日线级自动化量化交易框架；经 5 年牛熊周期回测验证，实现累计收益率 276.03%，年化 27.45%。在大盘深跌 -27.39% 的极端熊市中，策略逆势斩获 +45.29% 的绝对收益。系统最终实现阿尔法 25.9%，贝塔 0.395，索提诺比率 1.168，夏普比率0.811，相对沪深300实现 326.68% 的累计超额收益，具备极强的抗下行风险与跨资产避险能力。",
+      isVideo: false,
+      images: ["/quant2.png","/quant1.jpg"]
     },
     {
       year: "2026",
